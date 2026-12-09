@@ -19,7 +19,7 @@
 
 国内 ChatGPT Plus 开通入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -156,7 +156,7 @@ Plus 对开发场景更加友好。
 
 相关方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -286,7 +286,7 @@ Plus 还是 Pro？
 
 入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 基本流程：
 
@@ -337,7 +337,7 @@ Plus 还是 Pro？
 
 进入：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 查看当前 Plus 方案。
 
@@ -451,7 +451,7 @@ Plus 到期后：
 
 续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -517,7 +517,7 @@ Plus 到期后：
 
 可以查看：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -548,6 +548,6 @@ Plus 更适合：
 
 国内 ChatGPT Plus、Pro 自助开通入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、支付方式、处理时间和售后规则，请以网站实时页面说明为准。
